@@ -1,4 +1,4 @@
-# Attendance-Management-
+# Attendance-Management System
 The Attendance Management System is a console-based application developed in the C programming language. It is designed to help maintain basic student records and manage attendance using file handling techniques. The program uses a structure to store each student’s ID, name, and attendance status, and it saves all information in a binary file so that the data remains available even after the program is closed.
 
 The system provides several core features, including adding new students, deleting existing students, updating student names, marking attendance, viewing all attendance records, and saving a daily attendance report as a text file. These features make the program more practical and closer to real-life attendance systems.
