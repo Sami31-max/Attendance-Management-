@@ -24,7 +24,7 @@ int main() {
     fclose(fp);
 
     while (1) {
-        printf("\n===== Attendance Management System =====\n");
+        printf("\n Attendance Management System\n");
         printf("1. Add Student\n");
         printf("2. Delete Student\n");
         printf("3. Update Student Name\n");
@@ -198,3 +198,4 @@ void saveDailyReport() {
 
     printf("Report saved as %s\n", filename);
 }
+
